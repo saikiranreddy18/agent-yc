@@ -1,0 +1,15 @@
+{
+  "name": "startup-oracle",
+  "version": "1.0.0",
+  "description": "Standalone startup advisor grounded in 1000+ real startup case studies (failures + successes). Retrieval-augmented — no fine-tuning required.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "merge": "node scripts/merge.js",
+    "stats": "node scripts/stats.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
